@@ -1,94 +1,79 @@
-```markdown
-#  E-Commerce Login Screen — Flutter
+# E-Commerce Login Screen — Flutter
 
-A clean, minimal login screen for an e-commerce mobile app built with Flutter.
-Designed with a focus on clean architecture, readable code, and smooth UI.
+A clean, minimal login screen UI for an e-commerce mobile app, built with Flutter as a learning project.
 
----
+> UI only — there is no backend or real authentication yet.
 
-##  Screenshots
+## Features
 
-> Add your screenshots here after running the app.
-
----
-
-##  Features
-
-- Email & Password login form
+- Email and password login form
 - Real-time validation with error messages
-- Show / Hide password toggle
+- Show / hide password toggle
 - Animated login button (scale effect on press)
 - Loading indicator while signing in
-- Forgot Password & Sign Up links (UI only)
-- Clean separation of UI, Logic, and Validation
+- Forgot Password and Sign Up links (UI only)
+- Simple separation of UI, logic, and validation
 
----
+## Project Structure
 
-##  Project Structure
-
-```
+```text
 lib/
 ├── main.dart
 ├── core/
 │   └── theme/
-│       └── app_theme.dart         # Colors & ThemeData
+│       └── app_theme.dart        # Colors and ThemeData
 └── features/
     └── auth/
         ├── validators/
-        │   └── auth_validators.dart    # Validation logic
+        │   └── auth_validators.dart   # Validation logic
         └── presentation/
             ├── controllers/
-            │   └── login_controller.dart   # State & business logic
+            │   └── login_controller.dart  # State and logic
             ├── widgets/
-            │   ├── auth_text_field.dart    # Reusable text field
-            │   └── login_button.dart       # Animated login button
+            │   ├── auth_text_field.dart   # Reusable text field
+            │   └── login_button.dart      # Animated login button
             └── screens/
-                └── login_screen.dart       # Main UI
+                └── login_screen.dart      # Main UI
 ```
 
----
-
-##  Tech Stack
+## Tech Stack
 
 | Technology | Usage |
 |---|---|
-| Flutter | UI Framework |
-| Dart | Programming Language |
-| ValueNotifier | State Management |
+| Flutter | UI framework |
+| Dart | Programming language |
+| ValueNotifier | Simple state management |
 | Flutter Form | Validation |
 
----
+## Getting Started
 
-##  Getting Started
+1. Clone the project:
 
-**1. Clone the project**
-```bash
-git clone https://github.com/your-username/ecommerce-login.git
-cd ecommerce-login
-```
+   ```bash
+   git clone https://github.com/a-abdelall/modern_login_screen.git
+   cd modern_login_screen
+   ```
 
-**2. Install dependencies**
-```bash
-flutter pub get
-```
+2. Install dependencies:
 
-**3. Run the app**
-```bash
-flutter run
-```
+   ```bash
+   flutter pub get
+   ```
 
----
+3. Run the app:
 
-##  Validation Rules
+   ```bash
+   flutter run
+   ```
+
+## Validation Rules
 
 | Field | Rule |
 |---|---|
-| Email | Must contain `@` and valid format |
+| Email | Must contain `@` and have a valid format |
 | Password | Minimum 6 characters |
 
----
-
-##  Color Palette
+## Color Palette
 
 | Name | Hex |
 |---|---|
@@ -98,17 +83,6 @@ flutter run
 | Background | `#F8F9FC` |
 | Error | `#DC2626` |
 
----
+## About
 
-##  Developer
-
-**Ahmed** — Flutter Developer
-- Platforms: Khamsat / Nafezly
-- Stack: Flutter · Dart · BLoC · Dio · Firebase
-
----
-
-##  License
-
-This project is open for personal and freelance use.
-```
+Built by [Ahmed Abdelaal](https://github.com/a-abdelall), a Computer Science student at Tanta University who is learning Flutter and Dart.
